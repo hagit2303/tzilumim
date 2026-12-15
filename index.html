@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-page="student">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>צילומי מחזור · יב</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c8102e;--red-soft:#fbe9ec;--blue:#1d4e89;--blue-soft:#e8eff8;--ink:#1c2230;--muted:#5d6678;--line:#dfe3ea;--bg:#f7f8fb;--ok:#1f7a4d;--ok-soft:#e3f3ea}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Assistant',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.5}
+header{background:#fff;border-bottom:4px solid var(--red);padding:18px 16px 14px;text-align:center}
+header .tag{display:inline-block;color:var(--blue);font-weight:700;font-size:.85rem;letter-spacing:.5px;border:1.5px solid var(--blue);border-radius:999px;padding:1px 12px;margin-bottom:6px}
+header h1{margin:0;font-size:1.7rem;font-weight:800;color:var(--blue)}
+header h1 span{color:var(--red)}
+main{max-width:640px;margin:0 auto;padding:16px}
+main.wide{max-width:980px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px;box-shadow:0 1px 3px rgba(20,30,60,.05)}
+.card h2{margin:0 0 10px;font-size:1.25rem;color:var(--blue);display:flex;align-items:center;gap:8px}
+.card h2 .num{background:var(--red);color:#fff;border-radius:50%;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:.95rem}
+label{display:block;font-weight:700;margin:10px 0 4px}
+input[type=text],input[type=tel],input[type=password],select{width:100%;font:inherit;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+input:focus,select:focus{outline:none;border-color:var(--blue)}
+.btn{appearance:none;font:inherit;font-weight:700;border:none;border-radius:10px;padding:11px 18px;cursor:pointer;background:var(--blue);color:#fff}
+.btn.red{background:var(--red)}
+.btn.ghost{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}
+.btn.small{padding:6px 12px;font-size:.9rem}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.row>*{flex:1}
+.row>.btn{flex:0 0 auto}
+.msg{border-radius:10px;padding:10px 12px;margin-top:10px;font-weight:600}
+.msg.err{background:var(--red-soft);color:var(--red)}
+.msg.ok{background:var(--ok-soft);color:var(--ok)}
+.msg.info{background:var(--blue-soft);color:var(--blue)}
+.hello{font-size:1.15rem}
+.hello b{color:var(--red)}
+.muted{color:var(--muted);font-size:.93rem}
+.check{display:flex;align-items:center;gap:10px;font-weight:700;margin:6px 0}
+.check input{width:22px;height:22px;accent-color:var(--blue)}
+.groups{display:grid;gap:10px;margin-top:10px}
+.group{border:1.5px solid var(--line);border-radius:12px;padding:12px}
+.group.mine{border-color:var(--red);background:var(--red-soft)}
+.group .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.group .title{font-weight:800;color:var(--blue)}
+.group .place{color:var(--red);font-weight:700}
+.group ul{margin:6px 0 0;padding-inline-start:20px}
+.pill{display:inline-block;border-radius:999px;padding:1px 10px;font-size:.85rem;font-weight:700;background:var(--blue-soft);color:var(--blue)}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}
+.pill.no{background:var(--red-soft);color:var(--red)}
+.hidden{display:none!important}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs .btn{flex:0 0 auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:right;vertical-align:middle}
+th{color:var(--blue);background:var(--blue-soft)}
+td select{padding:5px 6px;font-size:.9rem}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 12px}
+.stat{flex:1;min-width:120px;background:var(--blue-soft);border-radius:10px;padding:8px 10px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--blue)}
+.stat.r b{color:var(--red)}
+.day{margin-top:10px;background:var(--blue-soft);border-radius:10px;padding:10px 12px}
+.day b{color:var(--red)}
+.day .line{display:block}
+.photoIn{width:110px!important;padding:5px 8px!important;font-size:.9rem}
+.saved{color:var(--ok);font-weight:700;font-size:.85rem;margin-inline-start:6px}
+.print-class{break-inside:avoid;margin-bottom:18px}
+.print-class h3{margin:0 0 6px;color:var(--red)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:10px 0 24px}
+@media print{header,.tabs,.noprint,footer{display:none!important}body{background:#fff}.card{border:none;box-shadow:none;padding:0}}
+@keyframes pop{0%{transform:scale(.96);opacity:0}100%{transform:scale(1);opacity:1}}
+.pop{animation:pop .25s ease-out}
+</style>
+</head>
+<body>
+<header>
+  <div class="tag">שכבה יב · הכפר הירוק</div>
+  <h1>📸 צילומי <span>מחזור</span></h1>
+</header>
+
+<!-- ============ תלמיד ============ -->
+<main id="student" class="hidden">
+  <section class="card" id="login">
+    <h2>כניסה</h2>
+    <label for="tz">מספר תעודת זהות</label>
+    <div class="row">
+      <input id="tz" type="tel" inputmode="numeric" autocomplete="off" maxlength="9" placeholder="9 ספרות">
+      <button class="btn" id="go" type="button">כניסה</button>
+    </div>
+    <div id="loginMsg"></div>
+  </section>
+
+  <div id="me" class="hidden">
+    <section class="card pop">
+      <div class="hello">שלום <b id="meName"></b> · <span id="meCls"></span></div>
+      <div id="meDay" class="day"></div>
+      <div class="muted" id="meDate" style="margin-top:8px"></div>
+      <div class="muted noprint"><a href="#" id="logout">זה לא אני / יציאה</a></div>
+    </section>
+
+    <section class="card pop">
+      <h2><span class="num">1</span> צילום פספורט</h2>
+      <div id="passStatus"></div>
+      <label class="check"><input type="checkbox" id="passDone"> הצטלמתי צילום פספורט</label>
+      <div id="passFields">
+        <label for="photo">מספר התמונה</label>
+        <div class="row">
+          <input id="photo" type="text" maxlength="30" placeholder="המספר שהצלמת אמרה">
+          <button class="btn" id="savePass" type="button">שמירה</button>
+        </div>
+      </div>
+      <div id="passMsg"></div>
+    </section>
+
+    <section class="card pop">
+      <h2><span class="num">2</span> צילום קבוצתי</h2>
+      <div id="groupStatus"></div>
+      <div id="myGroupTools" class="hidden">
+        <div id="placeTools">
+        <label for="newPlaceMine">שינוי מקום הצילום של הקבוצה</label>
+        <div class="row">
+          <input id="newPlaceMine" type="text" list="placesList" maxlength="60">
+          <button class="btn ghost" id="savePlace" type="button">עדכון מקום</button>
+        </div>
+        </div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost small" id="leave" type="button">יציאה מהקבוצה</button></div>
+      </div>
+      <h3 style="margin:16px 0 4px;color:var(--blue)" id="groupsTitle">הקבוצות בכיתה</h3>
+      <div class="muted" id="groupsHint"></div>
+      <div class="groups" id="groups"></div>
+      <div class="card" id="createBox" style="margin:14px 0 0;background:var(--blue-soft);border:none">
+        <b>➕ פתיחת קבוצה חדשה</b>
+        <label for="newPlace">איפה הקבוצה מצטלמת?</label>
+        <div class="row">
+          <input id="newPlace" type="text" list="placesList" maxlength="60" placeholder="למשל: ליד הספרייה">
+          <button class="btn red" id="create" type="button">פתיחה</button>
+        </div>
+      </div>
+      <datalist id="placesList"></datalist>
+      <div id="groupMsg"></div>
+    </section>
+  </div>
+</main>
+
+<!-- ============ צוות ============ -->
+<main id="staff" class="hidden wide">
+  <section class="card" id="sLogin">
+    <h2>כניסת צוות</h2>
+    <div class="muted">מחנכים: קוד הכיתה. רכזת השכבה והצלמת: קוד הצוות.</div>
+    <label for="scode">קוד</label>
+    <div class="row">
+      <input id="scode" type="password" autocomplete="off">
+      <button class="btn" id="sgo" type="button">כניסה</button>
+    </div>
+    <div id="sMsg"></div>
+  </section>
+
+  <div id="sMain" class="hidden">
+    <div class="tabs noprint">
+      <select id="sClass" style="flex:1;min-width:200px"></select>
+      <button class="btn ghost" id="sSyncBtn" type="button">🔄 קליטה מהטופס</button>
+      <button class="btn ghost" id="sMissBtn" type="button">🚫 מי לא נרשם</button>
+      <button class="btn ghost" id="sDaysBtn" type="button">🗓️ לוח ימי צילום</button>
+      <button class="btn ghost" id="sAllBtn" type="button">📋 רשימה לצלמת (כל השכבה)</button>
+      <button class="btn ghost" id="sSumBtn" type="button">📊 סיכום</button>
+      <button class="btn ghost" id="sPrint" type="button">🖨️ הדפסה</button>
+    </div>
+    <div id="sOut"></div>
+    <div id="sMsg2"></div>
+  </div>
+</main>
+
+<footer>צילומי מחזור · יב</footer>
+
+<script>
+const API = 'https://script.google.com/macros/s/AKfycbwOGPrAr8tokhLU0gKaJyxGq9CQy1kH9P5gByrSzCb5a6DsbKGotijPIsra_3ThbD9x8Q/exec';
+const PAGE = document.documentElement.dataset.page;
+// פנייה לשרת בלי עוגיות, ולכן חשבונות הגוגל שמחוברים בדפדפן לא משפיעים
+function runner(ok, bad) {
+  return new Proxy({}, { get: (_, k) => {
+    if (k === 'withSuccessHandler') return (f) => runner(f, bad);
+    if (k === 'withFailureHandler') return (f) => runner(ok, f);
+    return (...args) => {
+      fetch(API, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: k, args }) })
+        .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then((v) => ok && ok(v), (e) => bad && bad(e));
+    };
+  } });
+}
+const google = { script: { run: runner() } };
+const $ = (id) => document.getElementById(id);
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  if (attrs) for (const k in attrs) { if (k === 'class') e.className = attrs[k]; else if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+  kids.forEach((k) => { if (k != null) e.appendChild(typeof k === 'string' ? document.createTextNode(k) : k); });
+  return e;
+}
+function show(box, kind, text) { const b = $(box); b.textContent = ''; if (text) b.appendChild(el('div', { class: 'msg ' + kind, text })); }
+function call(fn, args, onOk, msgBox, btn) {
+  if (btn) btn.disabled = true;
+  if (msgBox) show(msgBox, 'info', 'רגע...');
+  google.script.run
+    .withSuccessHandler((r) => { if (btn) btn.disabled = false; if (r && r.success) { if (msgBox) show(msgBox); onOk(r); } else show(msgBox, 'err', (r && r.error) || 'שגיאה'); })
+    .withFailureHandler((e) => { if (btn) btn.disabled = false; show(msgBox, 'err', 'אין חיבור לשרת. אפשר לנסות שוב.'); })[fn](...args);
+}
+
+/* ---------- תלמיד ---------- */
+let TZ = '', STATE = null;
+function enter() {
+  const v = $('tz').value.replace(/\D/g, '');
+  if (!v) return show('loginMsg', 'err', 'יש להקליד מספר תעודת זהות.');
+  call('lookupStudent', [v], (r) => { TZ = v; try { localStorage.setItem('photoTz', v); } catch (e) {} render(r); }, 'loginMsg', $('go'));
+}
+function render(r) {
+  STATE = r;
+  $('login').classList.add('hidden'); $('me').classList.remove('hidden');
+  const m = r.me, s = r.settings;
+  $('meName').textContent = m.first + ' ' + m.last;
+  $('meCls').textContent = m.cls + ' (' + m.teacher + ')';
+  const note = $('meDate'); note.textContent = '';
+  if (s.photoDate) s.photoDate.split(/\n|\\n/).filter(String).forEach((line) => note.appendChild(el('div', { text: '📣 ' + line })));
+  const md = $('meDay'); md.textContent = '';
+  if (r.day) {
+    md.appendChild(el('span', { class: 'line' }, '🗓️ יום הצילום של הכיתה: ', el('b', { text: 'יום ' + r.day.weekday + ' ' + r.day.date })));
+    md.appendChild(el('span', { class: 'line', text: '🪪 צילום פספורט: ' + r.day.passHours }));
+    md.appendChild(el('span', { class: 'line', text: '👥 צילום קבוצתי: ' + r.day.hours }));
+    if (!m.pass) md.appendChild(el('span', { class: 'line muted', text: 'לא הספקת להצטלם פספורט? אפשר להשלים בכל אחד מימי הצילום הבאים, בשעות 8:00 עד 9:30.' }));
+  } else md.appendChild(el('span', { text: '🗓️ יום הצילום של הכיתה עוד לא נקבע.' }));
+  // פספורט
+  $('passDone').checked = m.pass; $('photo').value = m.photo;
+  $('passFields').classList.toggle('hidden', !m.pass);
+  $('passStatus').textContent = '';
+  $('passStatus').appendChild(m.pass ? el('span', { class: 'pill ok', text: '✓ נרשם: תמונה ' + m.photo }) : el('span', { class: 'pill no', text: 'עוד לא נרשם' }));
+  // מקומות מוצעים
+  const dl = $('placesList'); dl.textContent = '';
+  s.places.forEach((p) => dl.appendChild(el('option', { value: p })));
+  // קבוצה
+  const gs = $('groupStatus'); gs.textContent = '';
+  if (m.group) gs.appendChild(el('span', { class: 'pill ok', text: '✓ קבוצה ' + m.group + (m.gcls !== m.cls ? ' של ' + m.gcls : '') + ' · ' + m.place }));
+  else gs.appendChild(el('span', { class: 'pill no', text: 'עוד לא נבחרה קבוצה' }));
+  $('myGroupTools').classList.toggle('hidden', !m.group);
+  $('newPlaceMine').value = m.place || '';
+  const box = $('groups'); box.textContent = '';
+  $('createBox').classList.toggle('hidden', !s.studentsCreate);
+  $('leave').parentElement.classList.toggle('hidden', !s.studentsCreate);
+  $('groupsTitle').textContent = s.studentsCreate ? 'הקבוצות בכיתה' : 'הקבוצה שלי';
+  $('placeTools').classList.toggle('hidden', !s.studentsCreate);
+  $('groupsHint').textContent = s.studentsCreate ? 'הקבוצה כבר קיימת? לוחצים "הצטרפות". אם לא, פותחים קבוצה חדשה, והחברים מצטרפים אליה.' : (m.group ? 'אלה התלמידים שמצטלמים איתך בתמונה הקבוצתית. טעות? אפשר לפנות למחנך או למחנכת.' : '');
+  if (!r.groups.length) box.appendChild(el('div', { class: 'msg err', text: s.studentsCreate ? 'עוד לא נפתחו קבוצות בכיתה.' : 'עוד לא שובצת לקבוצה לצילום הקבוצתי. אפשר לפנות למחנך או למחנכת.' }));
+  if (r.groupDay) box.appendChild(el('div', { class: 'msg info', text: '👥 הקבוצה שלך מצטלמת עם ' + m.gcls + ': יום ' + r.groupDay.weekday + ' ' + r.groupDay.date + ', ' + r.groupDay.hours }));
+  r.groups.forEach((g) => {
+    const full = g.members.length >= s.maxSize;
+    const head = el('div', { class: 'top' },
+      el('div', null, el('span', { class: 'title', text: 'קבוצה ' + g.no }), ' · ', el('span', { class: 'place', text: '📍 ' + g.place })),
+      g.mine ? el('span', { class: 'pill', text: 'הקבוצה שלי' })
+        : full ? el('span', { class: 'pill no', text: 'מלאה' })
+        : (() => { const b = el('button', { class: 'btn small', type: 'button', text: 'הצטרפות' }); b.onclick = () => call('joinGroup', [TZ, g.no], render, 'groupMsg', b); return b; })());
+    const ul = el('ul'); g.members.forEach((n) => ul.appendChild(el('li', { text: n })));
+    box.appendChild(el('div', { class: 'group' + (g.mine ? ' mine' : '') }, head, el('div', { class: 'muted', text: g.members.length + ' מתוך ' + s.maxSize }), ul));
+  });
+  const closed = !s.open;
+  ['savePass', 'create', 'leave', 'savePlace', 'passDone'].forEach((id) => $(id).disabled = closed);
+  if (closed) show('groupMsg', 'info', 'הרישום סגור. אפשר רק לצפות.');
+}
+function initStudent() {
+  $('student').classList.remove('hidden');
+  $('go').onclick = enter;
+  $('tz').addEventListener('keydown', (e) => { if (e.key === 'Enter') enter(); });
+  $('logout').onclick = (e) => { e.preventDefault(); try { localStorage.removeItem('photoTz'); } catch (x) {} TZ = ''; $('tz').value = ''; $('me').classList.add('hidden'); $('login').classList.remove('hidden'); };
+  $('passDone').onchange = () => {
+    $('passFields').classList.toggle('hidden', !$('passDone').checked);
+    if (!$('passDone').checked && STATE && STATE.me.pass) call('savePassport', [TZ, false, ''], render, 'passMsg');
+  };
+  $('savePass').onclick = () => call('savePassport', [TZ, true, $('photo').value], (r) => { render(r); show('passMsg', 'ok', 'נשמר ✓'); }, 'passMsg', $('savePass'));
+  $('create').onclick = () => call('createGroup', [TZ, $('newPlace').value], (r) => { $('newPlace').value = ''; render(r); show('groupMsg', 'ok', 'הקבוצה נפתחה ✓ עכשיו החברים בקבוצה מצטרפים אליה.'); }, 'groupMsg', $('create'));
+  $('leave').onclick = () => call('leaveGroup', [TZ], render, 'groupMsg', $('leave'));
+  $('savePlace').onclick = () => call('changePlace', [TZ, $('newPlaceMine').value], (r) => { render(r); show('groupMsg', 'ok', 'המקום עודכן ✓'); }, 'groupMsg', $('savePlace'));
+  let saved = ''; try { saved = localStorage.getItem('photoTz') || ''; } catch (e) {}
+  if (saved) { $('tz').value = saved; enter(); }
+}
+
+/* ---------- צוות ---------- */
+let CODE = '', CLASSES = [];
+function sEnter() {
+  const c = $('scode').value.trim();
+  call('staffLogin', [c], (r) => {
+    CODE = c; CLASSES = r.classes;
+    try { sessionStorage.setItem('photoStaff', c); } catch (e) {}
+    $('sLogin').classList.add('hidden'); $('sMain').classList.remove('hidden');
+    const sel = $('sClass'); sel.textContent = '';
+    sel.appendChild(el('option', { value: '', text: 'בחירת כיתה...' }));
+    CLASSES.forEach((k) => sel.appendChild(el('option', { value: k.cls, text: k.cls + ' · ' + k.teacher })));
+    sel.onchange = () => sel.value && loadClass(sel.value);
+    ['sAllBtn', 'sSumBtn', 'sMissBtn', 'sDaysBtn', 'sSyncBtn'].forEach((id) => $(id).classList.toggle('hidden', !r.all));
+    sel.classList.toggle('hidden', !r.all);
+    if (r.all) showSummary(); else loadClass(CLASSES[0].cls);
+  }, 'sMsg', $('sgo'));
+}
+function loadClass(cls) { call('staffClass', [CODE, cls], renderClass, 'sMsg2'); }
+function renderClass(r) {
+  const out = $('sOut'); out.textContent = '';
+  const total = r.students.length, pass = r.students.filter((s) => s.pass).length, inG = r.students.filter((s) => s.group).length;
+  const card = el('section', { class: 'card pop' }, el('h2', { text: r.cls + ' · ' + r.teacher }));
+  card.appendChild(el('div', { class: 'stats' },
+    el('div', { class: 'stat' }, el('b', { text: pass + '/' + total }), 'צולמו פספורט'),
+    el('div', { class: 'stat' }, el('b', { text: inG + '/' + total }), 'רשומים בקבוצה'),
+    el('div', { class: 'stat r' }, el('b', { text: String(total - inG) }), 'עוד לא בקבוצה'),
+    el('div', { class: 'stat' }, el('b', { text: String(r.groups.length) }), 'קבוצות')));
+  // יום הצילום (קבוע, נקבע על ידי רכזת השכבה)
+  card.appendChild(el('div', { class: 'day' },
+    r.day ? el('span', { class: 'line' }, '🗓️ יום הצילום: ', el('b', { text: 'יום ' + r.day.weekday + ' ' + r.day.date })) : el('span', { class: 'line', text: '🗓️ יום הצילום עוד לא נקבע.' }),
+    r.day ? el('span', { class: 'line', text: '🪪 פספורט: ' + r.day.passHours + ' · 👥 צילום קבוצתי: ' + r.day.hours }) : null,
+    el('span', { class: 'line muted', text: 'הלוח נקבע על ידי רכזת השכבה. שינוי יום רק דרכה.' })));
+  // קבוצות
+  const gwrap = el('div', { class: 'groups' });
+  r.groups.forEach((g) => {
+    const placeIn = el('input', { type: 'text', value: g.place, maxlength: '60', class: 'noprint', style: 'width:auto;flex:1;padding:5px 8px' });
+    const pb = el('button', { class: 'btn ghost small noprint', type: 'button', text: 'עדכון מקום' });
+    pb.onclick = () => call('staffSetPlace', [CODE, r.cls, g.no, placeIn.value], renderClass, 'sMsg2', pb);
+    const ul = el('ul'); g.members.forEach((n) => ul.appendChild(el('li', { text: n })));
+    gwrap.appendChild(el('div', { class: 'group' },
+      el('div', { class: 'top' }, el('div', null, el('span', { class: 'title', text: 'קבוצה ' + g.no }), ' · ', el('span', { class: 'place', text: '📍 ' + g.place })), el('span', { class: 'pill', text: g.members.length + ' תלמידים' })),
+      ul, photoField(r.cls, g), el('div', { class: 'row noprint', style: 'margin-top:6px' }, placeIn, pb, (() => { const d = el('button', { class: 'btn ghost small', type: 'button', text: '🗑️ מחיקה' }); d.onclick = () => { if (window.confirm('למחוק את קבוצה ' + g.no + '? ' + (g.members.length ? 'החברים בה יחזרו לרשימת "בלי קבוצה".' : ''))) call('staffDeleteGroup', [CODE, r.cls, g.no], renderClass, 'sMsg2', d); }; return d; })())));
+  });
+  if (!r.groups.length) gwrap.appendChild(el('div', { class: 'muted', text: 'עוד לא נפתחו קבוצות.' }));
+  card.appendChild(el('h3', { text: 'קבוצות לצילום קבוצתי', style: 'color:var(--blue);margin:8px 0 0' }));
+  const np = el('input', { type: 'text', maxlength: '60', placeholder: 'מקום הצילום, למשל: ליד הספרייה', style: 'padding:8px 10px' });
+  const nb = el('button', { class: 'btn red', type: 'button', text: '➕ פתיחת קבוצה' });
+  nb.onclick = () => call('staffCreateGroup', [CODE, r.cls, np.value], renderClass, 'sMsg2', nb);
+  card.appendChild(el('div', { class: 'row noprint', style: 'margin:8px 0' }, np, nb));
+  card.appendChild(gwrap);
+  // טבלת תלמידים
+  card.appendChild(el('h3', { text: 'כל התלמידים', style: 'color:var(--blue);margin:16px 0 6px' }));
+  const tb = el('tbody');
+  r.students.forEach((s) => {
+    const sel = el('select', { class: 'noprint' });
+    sel.appendChild(el('option', { value: '', text: '— בלי קבוצה —' }));
+    r.groups.forEach((g) => { const o = el('option', { value: String(g.no), text: 'קבוצה ' + g.no + ' · ' + g.place }); if (!s.gcls && s.group === g.no) o.selected = true; sel.appendChild(o); });
+    sel.appendChild(el('option', { value: 'new', text: '➕ קבוצה חדשה' }));
+    sel.onchange = () => {
+      let place = '';
+      if (sel.value === 'new') { place = window.prompt('מקום הצילום של הקבוצה החדשה:') || ''; if (!place) { sel.value = s.group ? String(s.group) : ''; return; } }
+      call('staffMove', [CODE, s.tz, sel.value === 'new' ? 'new' : sel.value === '' ? '' : Number(sel.value), place], renderClass, 'sMsg2');
+    };
+    tb.appendChild(el('tr', null,
+      el('td', { text: s.name }),
+      el('td', null, passField(s)),
+      el('td', null, s.group ? el('span', { text: 'קבוצה ' + s.group + (s.gcls ? ' של ' + s.gcls : '') }) : el('span', { class: 'pill no', text: 'אין' }), sel)));
+  });
+  card.appendChild(el('table', null, el('thead', null, el('tr', null, el('th', { text: 'שם' }), el('th', { text: 'פספורט (מס׳ תמונה)' }), el('th', { text: 'קבוצה' }))), tb));
+  out.appendChild(card);
+}
+function photoField(cls, g) {
+  const inp = el('input', { type: 'text', class: 'photoIn', value: g.photo || '', maxlength: '30', placeholder: 'מס׳ תמונה' });
+  const ok = el('span', { class: 'saved' });
+  inp.onchange = () => { ok.textContent = '...'; google.script.run.withSuccessHandler((x) => { ok.textContent = x && x.success ? '✓ נשמר' : 'שגיאה'; }).withFailureHandler(() => { ok.textContent = 'שגיאה'; }).staffSetGroupPhoto(CODE, cls, g.no, inp.value); };
+  return el('div', { style: 'margin-top:6px' }, '📷 מספר תמונה קבוצתית: ', inp, ok);
+}
+function passField(s) {
+  const inp = el('input', { type: 'text', class: 'photoIn', value: s.photo || '', maxlength: '30', placeholder: 'מס׳ תמונה' });
+  const ok = el('span', { class: 'saved' });
+  inp.onchange = () => { ok.textContent = '...'; google.script.run.withSuccessHandler((x) => { ok.textContent = x && x.success ? '✓' : 'שגיאה'; }).withFailureHandler(() => { ok.textContent = 'שגיאה'; }).staffSetPassport(CODE, s.tz, inp.value); };
+  return el('span', null, inp, ok);
+}
+function dateKey(d) { if (!d) return 9e9; const p = d.date.split('/'); return Number(p[2] + p[1] + p[0]) * 10 + (d.id % 10); }
+function showAll(mode) {
+  call('staffAll', [CODE], (r) => {
+    const out = $('sOut'); out.textContent = '';
+    $('sClass').value = '';
+    if (mode === 'miss') {
+      const card = el('section', { class: 'card pop' }, el('h2', { text: '🚫 מי לא נרשם' }));
+      let tg = 0, tp = 0;
+      r.classes.forEach((c) => { tg += c.noGroup.length; tp += c.noPass.length; });
+      card.appendChild(el('div', { class: 'stats' },
+        el('div', { class: 'stat r' }, el('b', { text: String(tg) }), 'בלי קבוצה (כל השכבה)'),
+        el('div', { class: 'stat r' }, el('b', { text: String(tp) }), 'בלי רישום פספורט')));
+      r.classes.forEach((c) => {
+        if (!c.noGroup.length && !c.noPass.length) return;
+        const box = el('div', { class: 'print-class' }, el('h3', { text: c.cls + ' · ' + c.teacher }));
+        if (c.noGroup.length) box.appendChild(el('div', null, el('b', { text: 'בלי קבוצה (' + c.noGroup.length + '): ' }), c.noGroup.join(', ')));
+        if (c.noPass.length) box.appendChild(el('div', { class: 'muted', style: 'margin-top:4px' }, el('b', { text: 'בלי רישום פספורט (' + c.noPass.length + '): ' }), c.noPass.join(', ')));
+        card.appendChild(box);
+      });
+      if (!tg && !tp) card.appendChild(el('div', { class: 'msg ok', text: 'כל התלמידים רשומים ✓' }));
+      out.appendChild(card);
+      return;
+    }
+    if (mode === 'days') {
+      const tb = el('tbody');
+      r.slots.forEach((sl) => tb.appendChild(el('tr', null, el('td', { text: 'יום ' + sl.weekday + ' ' + sl.date }), el('td', { text: sl.passHours }), el('td', { text: sl.hours }), el('td', null, sl.cls ? el('b', { text: sl.cls }) : el('span', { class: 'pill', text: 'פנוי' })), el('td', { text: sl.teacher }))));
+      const none = r.classes.filter((c) => !c.day).map((c) => c.cls + ' ' + c.teacher);
+      out.appendChild(el('section', { class: 'card pop' }, el('h2', { text: '🗓️ לוח ימי צילום' }),
+        el('table', null, el('thead', null, el('tr', null, ...['תאריך', 'פספורט', 'צילום קבוצתי', 'כיתה', 'מחנך/ת'].map((h) => el('th', { text: h })))), tb),
+        none.length ? el('div', { class: 'msg info', text: 'עוד לא בחרו יום: ' + none.join(', ') }) : null));
+      return;
+    }
+    if (mode === 'sum') {
+      const tb = el('tbody'); let T = 0, P = 0, G = 0, N = 0;
+      r.classes.forEach((c) => { T += c.total; P += c.passCount; G += c.inGroup; N += c.groups.length;
+        tb.appendChild(el('tr', null, el('td', { text: c.cls }), el('td', { text: c.teacher }), el('td', { text: c.day ? c.day.date + ' ' + c.day.hours : '—' }), el('td', { text: String(c.total) }), el('td', { text: String(c.passCount) }), el('td', { text: String(c.inGroup) }), el('td', { text: String(c.total - c.inGroup) }), el('td', { text: String(c.groups.length) }))); });
+      tb.appendChild(el('tr', { style: 'font-weight:800' }, el('td', { text: 'סה״כ' }), el('td'), el('td'), el('td', { text: String(T) }), el('td', { text: String(P) }), el('td', { text: String(G) }), el('td', { text: String(T - G) }), el('td', { text: String(N) })));
+      out.appendChild(el('section', { class: 'card pop' }, el('h2', { text: '📊 סיכום השכבה' }),
+        el('table', null, el('thead', null, el('tr', null, ...['כיתה', 'מחנך/ת', 'יום ושעה', 'תלמידים', 'צולמו פספורט', 'בקבוצה', 'עוד לא בקבוצה', 'קבוצות'].map((h) => el('th', { text: h })))), tb)));
+      return;
+    }
+    const card = el('section', { class: 'card pop' }, el('h2', { text: '📋 רשימה לצלמת' }), el('div', { class: 'muted', text: 'לפי כיתה ולפי קבוצה. בסוף: צילומי פספורט.' }));
+    r.classes.slice().sort((a, b) => dateKey(a.day) - dateKey(b.day)).forEach((c) => {
+      if (!c.groups.length) return;
+      const when = c.day ? ' · יום ' + c.day.weekday + ' ' + c.day.date + ' · ' + c.day.hours : ' · יום לא נקבע';
+      const box = el('div', { class: 'print-class' }, el('h3', { text: c.cls + ' · ' + c.teacher + when }));
+      const tb = el('tbody');
+      c.groups.forEach((g) => { const pf = photoField(c.cls, g); tb.appendChild(el('tr', null, el('td', { text: 'קבוצה ' + g.no }), el('td', { text: g.place }), el('td', { text: String(g.members.length) }), el('td', { text: g.members.join(', ') }), el('td', null, pf.querySelector('input'), pf.querySelector('.saved')))); });
+      box.appendChild(el('table', null, el('thead', null, el('tr', null, ...['קבוצה', 'מקום', 'מס׳', 'שמות', 'מספר תמונה'].map((h) => el('th', { text: h })))), tb));
+      card.appendChild(box);
+    });
+    card.appendChild(el('h2', { text: 'צילומי פספורט', style: 'margin-top:20px' }));
+    r.classes.forEach((c) => {
+      if (!c.passport.length) return;
+      const box = el('div', { class: 'print-class' }, el('h3', { text: c.cls }));
+      const tb = el('tbody');
+      c.passport.forEach((p) => tb.appendChild(el('tr', null, el('td', { text: p.name }), el('td', { text: p.photo }))));
+      box.appendChild(el('table', null, el('thead', null, el('tr', null, el('th', { text: 'שם' }), el('th', { text: 'מספר תמונה' }))), tb));
+      card.appendChild(box);
+    });
+    out.appendChild(card);
+  }, 'sMsg2');
+}
+function showSummary() { showAll('sum'); }
+function initStaff() {
+  $('staff').classList.remove('hidden');
+  $('sgo').onclick = sEnter;
+  $('scode').addEventListener('keydown', (e) => { if (e.key === 'Enter') sEnter(); });
+  $('sAllBtn').onclick = () => showAll('all');
+  $('sDaysBtn').onclick = () => showAll('days');
+  $('sMissBtn').onclick = () => showAll('miss');
+  $('sSyncBtn').onclick = () => call('staffSync', [CODE], (r) => show('sMsg2', 'ok', r.message), 'sMsg2', $('sSyncBtn'));
+  $('sSumBtn').onclick = showSummary;
+  $('sPrint').onclick = () => window.print();
+  let c = ''; try { c = sessionStorage.getItem('photoStaff') || ''; } catch (e) {}
+  if (c) { $('scode').value = c; sEnter(); }
+}
+
+(PAGE === 'staff' ? initStaff : initStudent)();
+</script>
+</body>
+</html>
