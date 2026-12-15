@@ -169,7 +169,7 @@ async function initStudent() {
 let CODE = '', ALL = false, V = null, TAB = 'group';
 function staffLogin(err) {
   const c = el('input', { id: 'code', type: 'password', inputmode: 'numeric', autocomplete: 'off' }), out = el('div', null, err ? msg('err', err) : null), b = el('button', { class: 'btn', type: 'button', text: 'כניסה' });
-  b.onclick = () => busy(b, out, () => enter(c.value.trim()));
+  b.onclick = () => busy(b, out, () => enter(c.value.replace(/\D/g, '')));
   c.onkeydown = (e) => { if (e.key === 'Enter') b.click(); };
   put(el('section', { class: 'card' }, el('h2', { text: 'כניסת צוות' }), el('label', { for: 'code', text: 'קוד אישי' }), el('div', { class: 'row' }, c, b), out));
 }
